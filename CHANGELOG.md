@@ -2,6 +2,12 @@
 
 Full version history for Live MLB Scoreboard, newest first. The [README](README.md) lists the three most recent updates.
 
+**v1.0.27.0**
+- Pregame keys match the other Live Sports Scores plugins: the teams stack on two lines (away team on top, "@ home" below, with a small "@") and the start time sits underneath
+- Doubleheaders show the game number in gray above the time ("Game 2")
+- Postponed, canceled, suspended, delayed and warmup keys use the same stacked teams
+- A postseason opponent that isn't decided yet shows its placeholder (e.g. `TB/CLE` for a World Series game) instead of "MLB"
+
 **v1.0.26.0**
 - Score flash is now 5 solid blinks of the scoring team's color with no text, so it reads at a glance even on light team colors
 - New: right after the flash, a 3-second card shows the scoring team and how many runs scored (e.g. ATL / +2 RUNS), then the score returns
