@@ -1,5 +1,7 @@
 # Live MLB Scoreboard — Stream Deck Plugin
 
+> **Live MLB Scoreboard has moved to Live MLB Scores 2.0.** This plugin is in maintenance mode (fixes only). The Scoreboard action is now part of [Live MLB Scores](https://github.com/ThatSportsGamer/live-mlb-scores-for-stream-deck), with every level of play, per-board settings, and the run-score flash. Your keys don't carry over, so add them again in 2.0.
+
 ![Live MLB Scoreboard in action](assets/LiveMLBScoreboardThumbnail.png)
 
 A Stream Deck plugin that displays today's full MLB schedule across multiple keys — one game per key, updating live every 30 seconds. Designed for the Stream Deck XL or any setup with 15 or more keys.
